@@ -1,0 +1,22 @@
+{
+  "timestamp": "2026-04-18T07:26:37.489Z",
+  "reason": "compaction",
+  "status": {
+    "version": "2.0",
+    "lastUpdated": "2026-04-18T04:20:43.952Z",
+    "activeFeatures": [],
+    "primaryFeature": null,
+    "features": {},
+    "pipeline": {
+      "currentPhase": 1,
+      "level": "Dynamic",
+      "phaseHistory": []
+    },
+    "session": {
+      "startedAt": "2026-04-18T04:20:43.952Z",
+      "onboardingCompleted": false,
+      "lastActivity": "2026-04-18T04:20:43.952Z"
+    },
+    "history": []
+  }
+}

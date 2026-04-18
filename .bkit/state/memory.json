@@ -1,0 +1,22 @@
+{
+  "sessionCount": 3,
+  "lastSession": {
+    "startedAt": "2026-04-18T07:28:23.849Z",
+    "platform": "claude",
+    "level": "Starter"
+  },
+  "pdca": {
+    "currentFeature": "worka-mvp",
+    "phase": "design",
+    "history": [
+      {
+        "phase": "plan",
+        "completedAt": "2026-04-18T06:30:00.000Z"
+      },
+      {
+        "phase": "design",
+        "completedAt": "2026-04-18T07:00:00.000Z"
+      }
+    ]
+  }
+}
